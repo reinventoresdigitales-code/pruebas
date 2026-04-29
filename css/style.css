@@ -48,7 +48,7 @@ nav ul li a {
 
 /* Hero Section */
 .hero {
-    background: linear-gradient(to right, #2196F3, #1976D2);
+    background: linear-gradient(to right, #4CAF50, #388E3C);
     color: white;
     text-align: center;
     padding: 100px 20px;
@@ -66,7 +66,7 @@ nav ul li a {
 
 .cta-button {
     background: #fff;
-    color: #2196F3;
+    color: #4CAF50;
     padding: 10px 20px;
     border: none;
     border-radius: 5px;
@@ -116,7 +116,7 @@ input, textarea {
 }
 
 button[type="submit"] {
-    background: #2196F3;
+    background: #4CAF50;
     color: white;
     padding: 10px 20px;
     border: none;
